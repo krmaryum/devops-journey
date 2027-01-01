@@ -1,0 +1,40 @@
+# Secrets and keys - never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.ppk
+*.key
+id_rsa*
+id_ed25519*
+.aws/
+credentials
+credentials.csv
+*accessKeys*.csv
+kubeconfig*
+.kube/
+.vault_pass*
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!example.tfvars
+*.tfplan
+
+# Python / Node
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+
+# Logs, archives, OS and editor files
+*.log
+*.zip
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
