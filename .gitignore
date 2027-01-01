@@ -38,3 +38,16 @@ Thumbs.db
 desktop.ini
 .vscode/
 .idea/
+
+# Video and audio recordings
+*.[mM][pP]4
+*.[mM][kK][vV]
+*.[mM][oO][vV]
+*.[aA][vV][iI]
+*.[wW][mM][vV]
+*.[wW][eE][bB][mM]
+*.[mM]4[vV]
+*.[fF][lL][vV]
+*.[mM][pP]3
+*.[mM]4[aA]
+*.[wW][aA][vV]
