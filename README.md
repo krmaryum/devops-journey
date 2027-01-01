@@ -20,3 +20,7 @@ My notes, hands-on labs and projects from JEET Batch 12 (TrainWithShubham), Janu
 | 13 - AI-BankApp Capstone | [13-capstone](./13-capstone) |
 
 Daily notes: [notes.md](./notes.md)
+
+Full history: [history/DevOps-Journey-History.md](./history/DevOps-Journey-History.md)
+
+Interview questions: [interview/Interview-Questions.md](./interview/Interview-Questions.md)
